@@ -74,11 +74,14 @@ C:\HospitalADLab\Import-HospitalUsers.ps1
 
 ```text
 hospital-active-directory-lab/
-├── Import-HospitalUsers.ps1   # PowerShell bulk AD user onboarding script
-├── new_hires.csv              # Sample hospital staff onboarding data
-├── screenshots/               # Verification screenshots
+├── Import-HospitalUsers.ps1       # PowerShell bulk AD user onboarding script
+├── new_hires.csv                  # Sample hospital staff onboarding data
+├── screenshots/                   # Verification screenshots
 │   ├── aduc-ou-structure.png
-│   └── powershell-user-import.png
+│   ├── new-hires-csv.png
+│   ├── powershell-script.png
+│   ├── powershell-user-import.png
+│   └── rcac-group-membership.png
 └── README.md
 ```
 
@@ -87,7 +90,10 @@ hospital-active-directory-lab/
 Screenshots are stored separately in the [`screenshots/`](screenshots/) folder:
 
 - [Active Directory OU structure & RBAC security groups](screenshots/aduc-ou-structure.png)
+- [Sample HR onboarding CSV (`new_hires.csv`)](screenshots/new-hires-csv.png)
+- [PowerShell onboarding script (`Import-HospitalUsers.ps1`)](screenshots/powershell-script.png)
 - [PowerShell bulk user onboarding output](screenshots/powershell-user-import.png)
+- [RBAC security group membership verification](screenshots/rcac-group-membership.png)
 
 ---
 
