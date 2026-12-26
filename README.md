@@ -81,7 +81,11 @@ hospital-active-directory-lab/
 │   ├── new-hires-csv.png
 │   ├── powershell-script.png
 │   ├── powershell-user-import.png
-│   └── rcac-group-membership.png
+│   ├── rcac-group-membership.png
+│   ├── gpo-password-policy.png
+│   ├── gpo-account-lockout.png
+│   ├── gpo-screenlock.png
+│   └── gpo-block-usb.png
 └── README.md
 ```
 
@@ -94,6 +98,10 @@ Screenshots are stored separately in the [`screenshots/`](screenshots/) folder:
 - [PowerShell onboarding script (`Import-HospitalUsers.ps1`)](screenshots/powershell-script.png)
 - [PowerShell bulk user onboarding output](screenshots/powershell-user-import.png)
 - [RBAC security group membership verification](screenshots/rcac-group-membership.png)
+- [GPO: Strong password policy (12 characters, 90-day max age)](screenshots/gpo-password-policy.png)
+- [GPO: Account lockout policy (5 invalid attempts)](screenshots/gpo-account-lockout.png)
+- [GPO: Idle password-protected screen lock (`GPO-Hospital-ScreenLock`)](screenshots/gpo-screenlock.png)
+- [GPO: Block removable USB storage (`GPO-Hospital-BlockUSB`)](screenshots/gpo-block-usb.png)
 
 ---
 
